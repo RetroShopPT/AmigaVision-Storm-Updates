@@ -1,0 +1,34 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AmigaVision Storm Edition</title>
+        <item>
+            <title>0.2.0</title>
+            <pubDate>Tue, 15 Dec 2026 15:41:35 +0000</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## AmigaVision Storm Edition 0.2.0
+
+### Highlights
+
+- Sparkle 2.10.1 automatic update checks and a **Check for Updates…** command in the macOS app menu.
+- AGA-selected NEO68 Storm NEO68000 diagnostic, including the eight-plane indexed palette probe.
+- Read-only collection preflight and CPU profile comparison.
+
+### Platform
+
+Apple silicon and macOS 14 or later.
+
+### Scope
+
+This is an experimental diagnostic package. It does not boot Kickstart, Workbench or games. It does not include Kickstart ROMs, Workbench images, game images or user collection media.]]></description>
+            <enclosure url="https://github.com/RetroShopPT/AmigaVision-Storm-Updates/releases/download/v0.2.0/AmigaVision-Storm-Edition-0.2.0-macOS-arm64.zip" length="2338847" type="application/octet-stream" sparkle:edSignature="7JxPJervHYDbxynV285D0cw1aMhwik8vauEikcuPAXWydK38i4W6yXdkoNTnCMK8IXGkxnOQUpmex03L7DXKCA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: sCgJhNuTPXT/4vJKQXa8uW7ie7WC4GsiFM6R37dE3H/DL9Zd2d5ISmLjT7OGDh3hslPZ6cmAIZnu3NZHd2boBA==
+length: 1824
+-->
